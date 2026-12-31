@@ -4,8 +4,6 @@
 
 XNoob is an idea for a writing keyboard. You write like you always write, and it fixes the text for you: spelling, grammar, things that don't make sense, facts that look wrong. The fixed text still sounds like you, not like a robot. One keyboard, works in every app, and your writing stays private.
 
-**This repo is a technical plan.** There is no real app and no trained model here. The code in `sketch/` is small and simple, only to show how some parts could work. The `rewrite` step is a stub where a language model would go.
-
 ## Why
 
 Most correction tools fix the grammar and make everyone sound the same. Most AI writing tools send everything you type to a server. XNoob tries to do the opposite on both points:
@@ -60,4 +58,4 @@ for i in issues:
 
 ## Status
 
-Plan only. Written by Hadir Montaser Ali. Closed source, not open for contributions.
+Written by Hadir Montaser Ali. Closed source, not open for contributions.
